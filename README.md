@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="./assets/hero-glass.svg" width="100%" alt="Afrid Pasha H P — Software Developer and AI Enthusiast" />
+<img src="./assets/hero-glass.svg" width="100%" alt="Afrid Pasha H P — Backend Software Developer and Generative AI" />
 
 <br/><br/>
 
@@ -19,6 +19,13 @@
 <br/>
 
 <img src="./assets/about-glass.svg" width="100%" alt="About Afrid Pasha" />
+
+I build backend services and AI-enabled workflows using Java, Spring Boot, REST APIs and MySQL. My focus is reliable enterprise applications, document extraction and structured-data comparison with OpenAI agents, and automation with Microsoft Graph and Power Automate.
+
+- **Backend:** Java, Spring Boot, REST APIs, Maven, MySQL and SQL optimization.
+- **Generative AI:** OpenAI Platform, prompt engineering, agent workflows, extraction and comparison.
+- **Automation:** Microsoft Graph API and Power Automate; Python (intermediate).
+- **Growing:** React, Spring AI and enterprise system design.
 
 <br/>
 
